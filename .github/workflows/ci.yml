@@ -20,4 +20,5 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: node --test
       - name: Demo (exit code 1 by design)
-        run: node -e "process.exit(require('child_process').spawnSync(process.execPath, ['bin/cli.js', 'demo'], {stdio: 'inherit'}).status === 1 ? 0 : 1)"
+        run: >-
+          node -e "process.exit(require('child_process').spawnSync(process.execPath, ['bin/cli.js', 'demo'], {stdio: 'inherit'}).status === 1 ? 0 : 1)"

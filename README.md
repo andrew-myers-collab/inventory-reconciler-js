@@ -1,5 +1,7 @@
 # inventory-reconciler-js
 
+[![ci](https://github.com/andrew-myers-collab/inventory-reconciler-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/inventory-reconciler-js/actions/workflows/ci.yml)
+
 Warehouse and ERP stock files drift apart because of timing, double-posted adjustments, and unit-of-measure (UoM) errors. This tool compares both exports per item, warehouse, and lot, and explains each difference with a fixed rule order. It reads files only. It never writes to any system. This is a JavaScript (Node) port of `inventory-reconciler` (Python): same rules, same rounding, same exit codes, and the same results on the same data. A reader can compare the two implementations.
 
 ## Quick start

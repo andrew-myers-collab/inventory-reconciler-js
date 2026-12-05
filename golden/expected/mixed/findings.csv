@@ -1,0 +1,9 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message
+REC001,WMS only,high,MIX-7,W1,L2,,5,,,,,Key is in WMS only
+REC003,Drift,high,MIX-1,W1,L1,UNEXPLAINED,500,450,50,0,50,"WMS 500 vs ERP 450, drift 50, residual 50"
+REC003,Drift,high,MIX-2,W1,L1,EXPLAINED_PENDING,100,88,12,12,0,"WMS 100 vs ERP 88, drift 12, residual 0"
+REC003,Drift,high,MIX-3,W1,L1,UNEXPLAINED,40,28,12,24,-12,"WMS 40 vs ERP 28, drift 12, residual -12"
+REC003,Drift,high,MIX-6,W1,L1,UNEXPLAINED,-2,3,-5,0,-5,"WMS -2 vs ERP 3, drift -5, residual -5"
+REC005,Suspected UoM scale,high,MIX-4,W1,L1,,24,2,22,,,Quantities match after a factor of 12
+REC006,Double-posted adjustment,medium,MIX-3,W1,L1,,,,,,,"WMS adjustment ref R1 posted 3 times, delta 12, surplus 24"
+REC009,Negative on hand,medium,MIX-6,W1,L1,,-2,3,-5,,,Negative on hand

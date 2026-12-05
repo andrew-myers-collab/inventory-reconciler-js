@@ -1,0 +1,21 @@
+Warehouses: W1, W2
+as_of WMS 2026-03-02T06:00:00Z, ERP 2026-03-02T12:00:00Z
+Tolerance: pct 0.005, abs 1, skew 6 h, grace 24 h
+
+Rule    Name                         Count
+REC001  WMS only                         0
+REC002  ERP only                         1
+REC003  Drift                            3
+REC004  UoM label differs                1
+REC005  Suspected UoM scale              0
+REC006  Double-posted adjustment         0
+REC007  Unmatched adjustment             1
+REC008  As-of skew                       0
+REC009  Negative on hand                 1
+REC010  Unknown UoM                      1
+
+total |drift| 22, explained 10, pending 0, unexplained 12
+
+Top 5 UNEXPLAINED keys:
+  EDGE-9/W1/L1: WMS 20, ERP 30, drift -10
+  EDGE-11/W2/L1: WMS 9, ERP 11, drift -2

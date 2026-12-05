@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "rules": {
+    "REC001": 6,
+    "REC002": 4,
+    "REC003": 19,
+    "REC004": 5,
+    "REC005": 4,
+    "REC006": 5,
+    "REC007": 4,
+    "REC008": 1,
+    "REC009": 2,
+    "REC010": 3
+  },
+  "statuses": {
+    "UNEXPLAINED": 8,
+    "EXPLAINED": 9,
+    "EXPLAINED_PENDING": 2
+  },
+  "extended": {
+    "rules": {
+      "REC001": 1,
+      "REC002": 1,
+      "REC003": 4,
+      "REC011": 2,
+      "REC012": 1,
+      "REC013": 2
+    },
+    "statuses": {
+      "UNEXPLAINED": 4
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "REC004": 1,
+    "REC001": 0,
+    "REC002": 0
+  },
+  "statuses": {
+    "UNEXPLAINED": 0
+  },
+  "exit_code": 0,
+  "findings": [
+    {
+      "rule": "REC004",
+      "name": "UoM label differs",
+      "severity": "info",
+      "item": "CLN-3",
+      "warehouse": "W2",
+      "lot": "",
+      "status": "",
+      "wms_qty": "144",
+      "erp_qty": "144",
+      "drift": "0",
+      "explained": "",
+      "residual": "",
+      "message": "UoM labels differ: WMS ['CS'], ERP ['EA']"
+    }
+  ]
+}

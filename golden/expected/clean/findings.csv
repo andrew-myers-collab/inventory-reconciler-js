@@ -1,0 +1,2 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message
+REC004,UoM label differs,info,CLN-3,W2,,,144,144,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']"

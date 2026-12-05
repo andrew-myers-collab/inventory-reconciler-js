@@ -1,0 +1,89 @@
+[
+  {
+    "name": "demo_base",
+    "input_dir": "../samples/base",
+    "args": [],
+    "exit_code": 1
+  },
+  {
+    "name": "demo_extended",
+    "input_dir": "../samples/extended",
+    "args": [
+      "--alias",
+      "alias.csv",
+      "--cost",
+      "cost.csv",
+      "--tol-file",
+      "tol_overrides.csv",
+      "--lot-rollup"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "clean",
+    "input_dir": "clean",
+    "args": [],
+    "exit_code": 0
+  },
+  {
+    "name": "edge",
+    "input_dir": "edge",
+    "args": [],
+    "exit_code": 1
+  },
+  {
+    "name": "mixed",
+    "input_dir": "mixed",
+    "args": [],
+    "exit_code": 1
+  },
+  {
+    "name": "mixed_tuned",
+    "input_dir": "mixed",
+    "args": [
+      "--pct-tol",
+      "0.1",
+      "--abs-tol",
+      "3",
+      "--skew-hours",
+      "2",
+      "--grace-hours",
+      "48"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "base_tuned",
+    "input_dir": "../samples/base",
+    "args": [
+      "--pct-tol",
+      "0.01",
+      "--abs-tol",
+      "2",
+      "--skew-hours",
+      "12",
+      "--grace-hours",
+      "72"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "extended_cost_only",
+    "input_dir": "../samples/extended",
+    "args": [
+      "--cost",
+      "cost.csv"
+    ],
+    "exit_code": 1
+  },
+  {
+    "name": "extended_rollup_alias",
+    "input_dir": "../samples/extended",
+    "args": [
+      "--alias",
+      "alias.csv",
+      "--lot-rollup"
+    ],
+    "exit_code": 1
+  }
+]

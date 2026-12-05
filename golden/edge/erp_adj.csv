@@ -1,0 +1,2 @@
+txn_id,item,warehouse,lot,qty_delta,uom,reason_code,posted_at,ref
+T1,EDGE-9,W1,L1,10,EA,ADJ,2026-02-27T20:00:00+00:00,

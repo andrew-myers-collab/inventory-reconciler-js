@@ -1,0 +1,26 @@
+Warehouses: W1, W2
+as_of WMS 2026-03-02T06:00:00Z, ERP 2026-03-02T15:00:00Z
+Tolerance: pct 0.005, abs 1, skew 6 h, grace 24 h
+
+Rule    Name                         Count
+REC001  WMS only                         7
+REC002  ERP only                         5
+REC003  Drift                           23
+REC004  UoM label differs                5
+REC005  Suspected UoM scale              4
+REC006  Double-posted adjustment         5
+REC007  Unmatched adjustment             4
+REC008  As-of skew                       1
+REC009  Negative on hand                 2
+REC010  Unknown UoM                      3
+REC011  Item alias applied               2
+REC013  Re-lot suspected                 2
+
+total |drift| 320, explained 101, pending 12, unexplained 207
+
+Top 5 UNEXPLAINED keys:
+  DEMO-2030/W1/L01: WMS 100, ERP 60, drift 40
+  DEMO-2030/W1/L02: WMS 20, ERP 60, drift -40
+  DEMO-1015/W1/L01: WMS 100, ERP 80, drift 20
+  DEMO-1029/W2/L01: WMS 100, ERP 80, drift 20
+  DEMO-2010/W1/L01: WMS 100, ERP 80, drift 20

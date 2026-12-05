@@ -1,0 +1,65 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message,unit_cost,value
+REC001,WMS only,high,DEMO-1010,W2,L02,,287,,,,,Key is in WMS only,0.25,71.75
+REC001,WMS only,high,DEMO-1022,W2,L01,,167,,,,,Key is in WMS only,1.0,167.00
+REC001,WMS only,high,DEMO-1025,W1,L02,,221,,,,,Key is in WMS only,1.75,386.75
+REC001,WMS only,high,DEMO-1046,W1,L02,,130,,,,,Key is in WMS only,0.25,32.50
+REC001,WMS only,high,DEMO-1046,W2,L01,,215,,,,,Key is in WMS only,0.25,53.75
+REC001,WMS only,high,DEMO-1048,W2,L01,,126,,,,,Key is in WMS only,0.75,94.50
+REC001,WMS only,high,DEMO-2031,W1,L01,,50,,,,,Key is in WMS only,0.125,6.25
+REC002,ERP only,high,DEMO-1011,W1,L01,,,52,,,,Key is in ERP only,0.5,26.00
+REC002,ERP only,high,DEMO-1022,W2,L02,,,289,,,,Key is in ERP only,1.0,289.00
+REC002,ERP only,high,DEMO-1043,W1,L01,,,242,,,,Key is in ERP only,1.75,423.50
+REC002,ERP only,high,DEMO-1047,W1,L02,,,68,,,,Key is in ERP only,0.5,34.00
+REC002,ERP only,high,DEMO-2031,W1,L02,,,50,,,,Key is in ERP only,0.125,6.25
+REC003,Drift,high,DEMO-1002,W2,L02,EXPLAINED,148,133,15,15,0,"WMS 148 vs ERP 133, drift 15, residual 0",0.5,7.50
+REC003,Drift,high,DEMO-1003,W1,L01,EXPLAINED,179,189,-10,-10,0,"WMS 179 vs ERP 189, drift -10, residual 0",0.75,7.50
+REC003,Drift,medium,DEMO-1006,W2,L01,EXPLAINED_PENDING,201,194,7,7,0,"WMS 201 vs ERP 194, drift 7, residual 0",1.5,10.50
+REC003,Drift,medium,DEMO-1006,W2,L02,EXPLAINED,167,159,8,8,0,"WMS 167 vs ERP 159, drift 8, residual 0",1.5,12.00
+REC003,Drift,low,DEMO-1013,W2,L01,UNEXPLAINED,1000,993,7,0,7,"WMS 1000 vs ERP 993, drift 7, residual 7",1.0,7.00
+REC003,Drift,medium,DEMO-1014,W2,L02,EXPLAINED,229,239,-10,-10,0,"WMS 229 vs ERP 239, drift -10, residual 0",1.25,12.50
+REC003,Drift,high,DEMO-1015,W1,L01,UNEXPLAINED,100,80,20,0,20,"WMS 100 vs ERP 80, drift 20, residual 20",1.5,30.00
+REC003,Drift,high,DEMO-1015,W2,L02,EXPLAINED,178,154,24,24,0,"WMS 178 vs ERP 154, drift 24, residual 0",1.5,36.00
+REC003,Drift,medium,DEMO-1027,W2,L02,UNEXPLAINED,400,388,12,0,12,"WMS 400 vs ERP 388, drift 12, residual 12",2.25,27.00
+REC003,Drift,high,DEMO-1028,W1,L01,EXPLAINED,117,126,-9,-9,0,"WMS 117 vs ERP 126, drift -9, residual 0",0.25,2.25
+REC003,Drift,high,DEMO-1029,W2,L01,UNEXPLAINED,100,80,20,0,20,"WMS 100 vs ERP 80, drift 20, residual 20",0.5,10.00
+REC003,Drift,medium,DEMO-1033,W1,L02,EXPLAINED,231,237,-6,-6,0,"WMS 231 vs ERP 237, drift -6, residual 0",1.5,9.00
+REC003,Drift,medium,DEMO-1035,W2,L02,EXPLAINED_PENDING,172,177,-5,-5,0,"WMS 172 vs ERP 177, drift -5, residual 0",2.0,10.00
+REC003,Drift,low,DEMO-1036,W2,L02,UNEXPLAINED,1000,993,7,0,7,"WMS 1000 vs ERP 993, drift 7, residual 7",2.25,15.75
+REC003,Drift,medium,DEMO-1038,W2,L02,EXPLAINED,162,155,7,7,0,"WMS 162 vs ERP 155, drift 7, residual 0",0.5,3.50
+REC003,Drift,high,DEMO-1039,W2,L01,EXPLAINED,130,118,12,12,0,"WMS 130 vs ERP 118, drift 12, residual 0",0.75,9.00
+REC003,Drift,medium,DEMO-1042,W2,L01,UNEXPLAINED,400,388,12,0,12,"WMS 400 vs ERP 388, drift 12, residual 12",1.5,18.00
+REC003,Drift,medium,DEMO-1048,W2,L02,UNEXPLAINED,400,388,12,0,12,"WMS 400 vs ERP 388, drift 12, residual 12",0.75,9.00
+REC003,Drift,low,DEMO-1050,W1,L02,UNEXPLAINED,1000,993,7,0,7,"WMS 1000 vs ERP 993, drift 7, residual 7",1.25,8.75
+REC003,Drift,high,DEMO-2010,W1,L01,UNEXPLAINED,100,80,20,0,20,"WMS 100 vs ERP 80, drift 20, residual 20",,
+REC003,Drift,low,DEMO-2021,W1,L01,UNEXPLAINED,100,101,-1,0,-1,"WMS 100 vs ERP 101, drift -1, residual -1 (item tolerance)",0.125,0.13
+REC003,Drift,high,DEMO-2030,W1,L01,UNEXPLAINED,100,60,40,0,40,"WMS 100 vs ERP 60, drift 40, residual 40",0.125,5.00
+REC003,Drift,high,DEMO-2030,W1,L02,UNEXPLAINED,20,60,-40,0,-40,"WMS 20 vs ERP 60, drift -40, residual -40",0.125,5.00
+REC004,UoM label differs,info,DEMO-1007,W2,L01,,60,60,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']",,
+REC004,UoM label differs,info,DEMO-1009,W2,L02,,60,60,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']",,
+REC004,UoM label differs,info,DEMO-1015,W1,L02,,60,60,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']",,
+REC004,UoM label differs,info,DEMO-1044,W1,L02,,60,60,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']",,
+REC004,UoM label differs,info,DEMO-1048,W1,L01,,60,60,0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']",,
+REC005,Suspected UoM scale,high,DEMO-1002,W2,L01,,12,144,-132,,,Quantities match after a factor of 12,0.5,66.00
+REC005,Suspected UoM scale,high,DEMO-1016,W2,L01,,12,144,-132,,,Quantities match after a factor of 12,1.75,231.00
+REC005,Suspected UoM scale,high,DEMO-1018,W2,L01,,12,144,-132,,,Quantities match after a factor of 12,2.25,297.00
+REC005,Suspected UoM scale,high,DEMO-1048,W1,L02,,12,144,-132,,,Quantities match after a factor of 12,0.75,99.00
+REC006,Double-posted adjustment,medium,DEMO-1006,W2,L02,,,,,,,"ERP adjustment ref REF-0005 posted 2 times, delta -8, surplus -8",,
+REC006,Double-posted adjustment,medium,DEMO-1014,W2,L02,,,,,,,"ERP adjustment ref REF-0004 posted 2 times, delta 10, surplus 10",,
+REC006,Double-posted adjustment,medium,DEMO-1015,W2,L02,,,,,,,"WMS adjustment ref REF-0003 posted 2 times, delta 24, surplus 24",,
+REC006,Double-posted adjustment,medium,DEMO-1033,W1,L02,,,,,,,"WMS adjustment ref REF-0002 posted 2 times, delta -6, surplus -6",,
+REC006,Double-posted adjustment,medium,DEMO-1039,W2,L01,,,,,,,"WMS adjustment ref REF-0001 posted 2 times, delta 12, surplus 12",,
+REC007,Unmatched adjustment,medium,DEMO-1002,W2,L02,UNMATCHED,,,,,,WMS adjustment A0009 ref REF-0006 delta 15 has no match in ERP,,
+REC007,Unmatched adjustment,medium,DEMO-1003,W1,L01,UNMATCHED,,,,,,WMS adjustment A0010 ref REF-0007 delta -10 has no match in ERP,,
+REC007,Unmatched adjustment,medium,DEMO-1028,W1,L01,UNMATCHED,,,,,,ERP adjustment T0008 ref REF-0008 delta 9 has no match in WMS,,
+REC007,Unmatched adjustment,medium,DEMO-1038,W2,L02,UNMATCHED,,,,,,ERP adjustment T0009 ref REF-0009 delta -7 has no match in WMS,,
+REC008,As-of skew,low,,,,,,,,,,Stock files differ by 9 h (limit 6 h),,
+REC009,Negative on hand,medium,DEMO-1008,W1,L01,,-3,-3,0,,,Negative on hand,,
+REC009,Negative on hand,medium,DEMO-1041,W2,L02,,-3,-3,0,,,Negative on hand,,
+REC010,Unknown UoM,medium,DEMO-1001,W1,L02,,,,,,,UoM has no factor row; row excluded from the comparison,,
+REC010,Unknown UoM,medium,DEMO-1018,W2,L02,,,,,,,UoM has no factor row; row excluded from the comparison,,
+REC010,Unknown UoM,medium,DEMO-1038,W2,L01,,,,,,,UoM has no factor row; row excluded from the comparison,,
+REC011,Item alias applied,info,DEMO-2001,W1,L01,,,,,,,alias DEMO-2001-OLD applied on WMS,,
+REC011,Item alias applied,info,DEMO-2002,W1,L01,,,,,,,alias DEMO-2002-LEGACY applied on ERP,,
+REC012,No cost row,low,DEMO-2010,,,,,,,,,No cost row for this item; value left out of the totals,,
+REC013,Re-lot suspected,medium,DEMO-2030,W1,,RELOT_SUSPECTED,,,,,,"Lot drifts net to 0 in the group: L01 +40, L02 -40",,
+REC013,Re-lot suspected,medium,DEMO-2031,W1,,RELOT_SUSPECTED,,,,,,"Lot drifts net to 0 in the group: L01 +50, L02 -50",,

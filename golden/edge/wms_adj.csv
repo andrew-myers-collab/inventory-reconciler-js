@@ -1,0 +1,4 @@
+adj_id,sku,warehouse,lot,qty_delta,uom,reason,posted_at,ref
+A1,EDGE-9,W1,L1,10,EA,COUNT,2026-02-27T06:00:00Z,
+A2,EDGE-10,W1,L1,10,EA,COUNT,2026-03-01T06:00:00Z,R-X
+A3,EDGE-9,W1,L1,4,DZ,COUNT,2026-02-27T06:00:00Z,R-Y

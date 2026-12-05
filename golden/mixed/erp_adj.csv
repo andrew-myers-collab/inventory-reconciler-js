@@ -1,0 +1,2 @@
+txn_id,item,warehouse,lot,qty_delta,uom,reason_code,posted_at,ref
+T1,MIX-3,W1,L1,12,EA,ADJ,2026-03-01T01:00:00Z,R1

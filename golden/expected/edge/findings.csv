@@ -1,0 +1,9 @@
+rule,name,severity,item,warehouse,lot,status,wms_qty,erp_qty,drift,explained,residual,message
+REC002,ERP only,high,EDGE-12,W1,L1,,,5,,,,Key is in ERP only
+REC003,Drift,high,EDGE-10,W1,L1,EXPLAINED,200,190,10,10,0,"WMS 200 vs ERP 190, drift 10, residual 0"
+REC003,Drift,high,EDGE-11,W2,L1,UNEXPLAINED,9,11,-2,0,-2,"WMS 9 vs ERP 11, drift -2, residual -2"
+REC003,Drift,high,EDGE-9,W1,L1,UNEXPLAINED,20,30,-10,0,-10,"WMS 20 vs ERP 30, drift -10, residual -10"
+REC004,UoM label differs,info,EDGE-8,W1,L1,,125.0,125,0.0,,,"UoM labels differ: WMS ['CS'], ERP ['EA']"
+REC007,Unmatched adjustment,medium,EDGE-10,W1,L1,UNMATCHED,,,,,,WMS adjustment A2 ref R-X delta 10 has no match in ERP
+REC009,Negative on hand,medium,EDGE-7,W1,"L,1",,-4,-4,0,,,Negative on hand
+REC010,Unknown UoM,medium,EDGE-6,W1,L1,,,,,,,UoM has no factor row; row excluded from the comparison
